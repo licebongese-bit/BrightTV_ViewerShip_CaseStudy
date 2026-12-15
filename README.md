@@ -62,9 +62,13 @@ Registered but never watched: 1,000 of 5,375 registered users (19%) never watche
 
 # 6. Recommendations
 Add Sport highlights, replays and week-ahead previews on Mondays, scheduled between 12:00 and 20:00.
+
 Re-activate the 1,000 registered non-viewers with a welcome offer and a prompt to complete their profile.
+
 Create content and campaigns that appeal to women (11% of users).
+
 Target under-25s and the KwaZulu-Natal, Mpumalanga and Limpopo provinces.
+
 Promote at peak times and add replays in the quiet hours.
 
 Group sizes are small in places, so each initiative should be tested before it is scaled.
