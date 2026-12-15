@@ -30,7 +30,7 @@ Read the deliverables in this order:
 
 5	PowerPoint presentation	The 20-minute presentation with speaker notes
 
--	Source data	The two source datasets: Viewership and User Profiles
+
 
 # 3. Data
 Dataset	Content	Size
