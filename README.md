@@ -75,16 +75,24 @@ Group sizes are small in places, so each initiative should be tested before it i
 
 # 7. How to reproduce
 Upload the Viewership and User Profiles datasets to Databricks as tables in a catalog and schema of your choice.
+
 Run the SQL query from top to bottom. The column-rename step overwrites the source table, so run it only once.
+
 Run the final SELECT at the end of the script and export the result to Excel.
+
 Paste the result into a Raw Data sheet and build the pivot tables from it.
-8. Limitations
+
+# 8. Limitations
 Short period: the data covers three months.
+
 No subscription data: there is no billing, subscription start date or churn information, so findings describe viewers, not paying subscribers.
+
 Second user ID column: the viewership file has an extra user ID column that differs from UserID on 485 rows. The join uses UserID.
+
 Zero-second sessions: about 8.6% of sessions record 0 seconds and were kept.
 Content categories: these are an analyst grouping of channels, so category results depend on that grouping.
 Recommendations: these are hypotheses supported by the data, not proven effects.
-9. Tools used
+
+# 9. Tools used
 
 Databricks (SQL), Excel (pivot tables and charts), PowerPoint, and an Excel Gantt chart for planning.
