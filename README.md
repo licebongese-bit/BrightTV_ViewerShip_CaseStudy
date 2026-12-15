@@ -21,10 +21,15 @@ Read the deliverables in this order:
 
 # Deliverable	What it is
 1	Gantt chart	Project plan, 18 to 30 November 2026, with task status and due-date check
+
 2	Methodology	How the analysis was built: data, cleaning steps, definitions, validation, limitations
+
 3	SQL query	Databricks SQL that cleans, joins and enriches the data written and submitted via Notepad++
+
 4	Excel workbook	The cleaned raw data, pivot tables and charts
+
 5	PowerPoint presentation	The 20-minute presentation with speaker notes
+
 -	Source data	The two source datasets: Viewership and User Profiles
 
 # 3. Data
