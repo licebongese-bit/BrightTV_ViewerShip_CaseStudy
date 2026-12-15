@@ -49,12 +49,18 @@ Full detail, definitions and the channel-to-category mapping are in the methodol
 
 # 5. Key findings
 Scale: 4,375 active users, 9,934 sessions and about 1,522 hours watched.
+
 Growth: active users and sessions both grew about 2.2 times from January to March 2016. Hours watched almost tripled (291 to 838 hours). April has only one day of data and is not treated as a decline.
+
 Audience: 85% of users are male, 67% are aged 25 to 44, and 54% are in Gauteng and the Western Cape.
+
 Content: Sport is 42% of sessions and 54% of hours watched.
+
 Low days: Monday is the weakest day (949 sessions against 1,675 on Friday), and Sport accounts for 71% of Monday's gap to the average day.
+
 Registered but never watched: 1,000 of 5,375 registered users (19%) never watched, and about three-quarters of them have incomplete profiles.
-6. Recommendations
+
+# 6. Recommendations
 Add Sport highlights, replays and week-ahead previews on Mondays, scheduled between 12:00 and 20:00.
 Re-activate the 1,000 registered non-viewers with a welcome offer and a prompt to complete their profile.
 Create content and campaigns that appeal to women (11% of users).
